@@ -541,7 +541,7 @@ const properties = [
     advert: "for-sale",
     propertyType: "Land",
     location: "Block C, Lekki Phase 2",
-    city: "Lagos",
+    city: "Lekki",
     state: "Lagos",
     description:
       "Dry corner plot measuring 650sqm in a serene gated community.",
