@@ -1,70 +1,70 @@
-# Getting Started with Create React App
+# PrimeShelter
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+PrimeShelter is a front-end real estate marketplace prototype focused on helping people discover property listings and estate agents in Nigeria. It brings property search, listing previews, agent discovery, and a property-request form together in a responsive web interface.
 
-## Available Scripts
+> **Project status:** This is a demonstration application. Listings and agents are local sample data; forms and account pages are not connected to a backend, and submitted information is not stored or sent.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- **Property discovery:** Browse featured homes and search listings by keyword, location, advert type, property type, and maximum price.
+- **Search results:** View matching listings, sort by most recent or price, and open listing photos in a lightbox.
+- **Agent discovery:** Browse sample agents and filter them by company name or location.
+- **Property requests:** Complete a form describing the property, budget, location, and contact details you are looking for. In this demo, submitting the form displays a confirmation but does not transmit the information.
+- **Account screens:** Preview registration and sign-in interfaces. Authentication is not implemented.
+- **Marketplace landing page:** Explore the home page, featured listings, project information, and calls to action for property seekers and agents.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Technology
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **React 19** and **React DOM** for the user interface.
+- **React Router 7** for client-side page routing.
+- **Create React App** (`react-scripts` 5) for the development server, test runner, and production build.
+- **CSS** for application styling.
+- **React Icons** for interface icons.
+- **React CountUp** and **React Intersection Observer** for animated statistics triggered as they enter view.
+- **Yet Another React Lightbox** for property photo galleries.
 
-### `npm test`
+Property and agent examples are maintained in local JavaScript modules under `src/data/`. The project currently has no API, database, or server-side application.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Getting started
 
-### `npm run build`
+### Prerequisites
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Node.js and npm
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Install and run
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm install
+npm start
+```
 
-### `npm run eject`
+The development server opens the app at [http://localhost:3000](http://localhost:3000).
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Available scripts
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Command | Description |
+| --- | --- |
+| `npm start` | Run the app in development mode. |
+| `npm test` | Run the Create React App test runner in watch mode. |
+| `npm run build` | Create an optimized production build in `build/`. |
+| `npm run eject` | Eject the Create React App configuration. This is a one-way operation. |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Prospective features
 
-## Learn More
+The following are prospective enhancements and are not part of the current implementation:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Connect listings, agents, and property requests to a secure backend and database.
+- Implement real account registration, sign-in, and user profiles.
+- Allow agents and property owners to create, edit, and manage property listings.
+- Deliver property requests and enquiries to agents, with saved searches and email alerts.
+- Add listing verification, moderation, and reporting workflows.
+- Provide map-based search, richer filters, and expanded listing details.
+- Improve the experience with automated tests, accessibility refinements, and production deployment documentation.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Authorship
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- **Author:** Abiodun Ojo
+- **Company:** PHENOMENAL SOFTWARES NIG. LTD (RC 9615166)
+- **Website:** https://phenomenalproductions.com.ng
+- **Date:** August 17, 2025

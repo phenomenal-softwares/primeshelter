@@ -813,7 +813,7 @@ const properties = [
     advert: "for-sale",
     propertyType: "Duplex",
     location: "Admiralty Way",
-    city: "Lagos",
+    city: "Lekki",
     state: "Lagos",
     description:
       "Exquisite 4-bedroom duplex with fitted kitchen, BQ, ample parking, and security gatehouse.",
